@@ -1,0 +1,39 @@
+---
+title: "The safe QR scanner"
+description: "Why Loyalty Draw scans go through a safety check, and how it works."
+---
+
+Loyalty Draw built the safe QR scanner because the whole platform runs on QR codes, and someone could replace a real one with a fake. The scanner is free for anyone to use, on any QR code, not just Loyalty Draw ones.
+
+## How to open it
+
+You can reach the safe QR scanner two ways:
+
+- Visit [loyaltydraw.com/scan](https://loyaltydraw.com/scan) on any device with a camera.
+- Tap the scan button in the Loyalty Draw site or app from any page.
+
+Either entry point opens the same scanner.
+
+## What happens when you scan
+
+### Loyalty Draw and Stripe QR codes
+
+If the code is an official Loyalty Draw or Stripe code, the scanner recognizes it instantly and takes you to the right page. There's no remote safety check because we already know those URLs are safe.
+
+This is what makes scanning a partner's QR at their location fast: the scanner skips the check and goes straight to the gift box game.
+
+### Any other QR code
+
+For any other code, the scanner sends the destination URL to the Google Safe Browsing API. Two outcomes:
+
+- **Site is not flagged.** The scanner shows you the URL with a "proceed at your own risk" notice. The usual button to continue is replaced with this cautionary flow, so you can decide whether to trust the destination.
+- **Site is flagged as malicious.** You see an explicit warning, the proceed button is disabled, and you have the option to copy the URL to your clipboard if you want to inspect it manually. Loyalty Draw will not take you to a known-malicious site.
+
+## Why it's worth using by default
+
+The native camera on your phone scans QR codes too, but it doesn't run a safety check. For Loyalty Draw scans, using the safe QR scanner means you're protected from someone replacing a partner's QR with a fake one. For everything else, you get a layer between you and the unknown internet.
+
+## What's next
+
+- [How qualifying scans work](/at-a-partner-location/qualifying-scans)
+- [VIP clubs](/at-a-partner-location/vip-clubs)

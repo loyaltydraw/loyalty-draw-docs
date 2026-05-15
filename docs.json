@@ -1,0 +1,121 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "maple",
+  "name": "Loyalty Draw Help",
+  "description": "Help center for Loyalty Draw members, partners, and curious newcomers.",
+  "colors": {
+    "primary": "#ffca00",
+    "light": "#ffd84d",
+    "dark": "#f0bd00"
+  },
+  "favicon": "/images/favicon.svg",
+  "logo": {
+    "light": "/images/logo-light.svg",
+    "dark": "/images/logo-dark.svg",
+    "href": "https://loyaltydraw.com"
+  },
+  "navigation": {
+    "groups": [
+      {
+        "group": "Getting started",
+        "icon": "rocket",
+        "pages": [
+          "index",
+          "getting-started/what-is-loyalty-draw",
+          "getting-started/create-your-account",
+          "getting-started/identity-verification",
+          "getting-started/membership-and-credit",
+          "glossary"
+        ]
+      },
+      {
+        "group": "At a partner location",
+        "icon": "map-pin",
+        "pages": [
+          "at-a-partner-location/qualifying-scans",
+          "at-a-partner-location/gift-box-game",
+          "at-a-partner-location/safe-qr-scanner",
+          "at-a-partner-location/vip-clubs",
+          "at-a-partner-location/punch-cards",
+          "at-a-partner-location/vip-rewards"
+        ]
+      },
+      {
+        "group": "The monthly draw",
+        "icon": "trophy",
+        "pages": [
+          "monthly-draw/how-the-prize-pool-works",
+          "monthly-draw/how-winners-are-drawn",
+          "monthly-draw/the-daily-free-play",
+          "monthly-draw/claiming-a-prize",
+          "monthly-draw/the-rules-page",
+          "monthly-draw/past-draws"
+        ]
+      },
+      {
+        "group": "Home Edition",
+        "icon": "house",
+        "pages": [
+          "home-edition/overview",
+          "home-edition/daily-home-games",
+          "home-edition/squad-games",
+          "home-edition/token-promotions",
+          "home-edition/prize-catalog"
+        ]
+      },
+      {
+        "group": "For partners",
+        "icon": "store",
+        "pages": [
+          "for-partners/overview",
+          "for-partners/setting-up-your-subscription",
+          "for-partners/activating-your-qr-code",
+          "for-partners/building-your-vip-club",
+          "for-partners/creating-punch-cards",
+          "for-partners/creating-vip-rewards",
+          "for-partners/creating-token-promotions",
+          "for-partners/admins-and-permissions",
+          "for-partners/youtube-and-twitch-feed",
+          "for-partners/reading-your-analytics"
+        ]
+      }
+    ]
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "Play",
+        "href": "https://loyaltydraw.com/game"
+      },
+      {
+        "label": "Home Edition",
+        "href": "https://loyaltydraw.com/home"
+      }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "Sign in",
+      "href": "https://loyaltydraw.com/login"
+    }
+  },
+  "footer": {
+    "socials": {
+      "x": "https://x.com/loyaltydraw",
+      "instagram": "https://instagram.com/loyaltydraw"
+    },
+    "links": [
+      {
+        "header": "Loyalty Draw",
+        "items": [
+          { "label": "Play", "href": "https://loyaltydraw.com/game" },
+          { "label": "Home Edition", "href": "https://loyaltydraw.com/home" },
+          { "label": "Draw results", "href": "https://loyaltydraw.com/draw" },
+          { "label": "Rules", "href": "https://loyaltydraw.com/rules" }
+        ]
+      }
+    ]
+  },
+  "search": {
+    "prompt": "Search the help center"
+  }
+}
